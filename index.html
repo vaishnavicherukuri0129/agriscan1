@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scan2Farm AI — Smart Farming Starts With Your Soil</title>
+  <meta name="description" content="AI-assisted smart farming prototype for Andhra Pradesh farmers: visible soil scanning, crop recommendations, yield estimation, weather alerts, and Telugu voice assistance.">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Primary navigation">
+      <div class="sidebar-brand" id="sidebar-brand" role="button" tabindex="0"></div>
+      <nav class="sidebar-nav" id="sidebar-nav"></nav>
+      <div class="sidebar-footer" id="sidebar-footer"></div>
+    </aside>
+
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <div class="app-main">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="menu-btn" id="btn-menu" aria-label="Toggle navigation menu"></button>
+          <div class="topbar-page-title" id="topbar-title">Home</div>
+        </div>
+        <div class="topbar-actions">
+          <span class="demo-chip" id="topbar-demo-chip"></span>
+          <button class="btn btn-secondary btn-sm btn-report-top" id="btn-top-report" title="Open printable farm report"></button>
+          <button class="lang-toggle-pill" id="btn-lang-toggle" type="button" title="Switch English / తెలుగు"></button>
+        </div>
+      </header>
+
+      <main class="page-content" id="page-content" tabindex="-1"></main>
+    </div>
+  </div>
+
+  <div id="auth-root" class="auth-root" style="display:none"></div>
+
+  <nav class="bottom-nav" id="bottom-nav" aria-label="Mobile quick navigation"></nav>
+  <div class="toast-container" id="toast-container" aria-live="polite"></div>
+
+  <!-- Data & Localization Modules -->
+  <script src="js/data/soils.js"></script>
+  <script src="js/data/crops.js"></script>
+  <script src="js/data/cropModel.js"></script>
+  <script src="js/data/districts.js"></script>
+  <script src="js/data/translations.js"></script>
+
+  <!-- TensorFlow.js Runtime (Apache 2.0) for Local Trained Soil Detector & Soil-Type Models -->
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.17.0/dist/tf.min.js" defer></script>
+
+  <!-- Core Services & Engines -->
+  <script src="js/core/icons.js"></script>
+  <script src="js/core/storage.js"></script>
+  <script src="js/core/locationSync.js"></script>
+  <script src="js/core/seasonService.js"></script>
+  <script src="js/core/authService.js"></script>
+  <script src="js/core/soilClassifier.js"></script>
+  <script src="js/core/cropEngine.js"></script>
+  <script src="js/core/yieldEngine.js"></script>
+  <script src="js/core/weatherService.js"></script>
+  <script src="js/core/profitService.js"></script>
+  <script src="js/core/speechService.js"></script>
+  <script src="js/core/charts.js"></script>
+
+  <!-- Feature Views -->
+  <script src="js/views/reportView.js"></script>
+  <script src="js/views/authView.js"></script>
+  <script src="js/views/profileView.js"></script>
+  <script src="js/views/homeView.js"></script>
+  <script src="js/views/dashboardView.js"></script>
+  <script src="js/views/scannerView.js"></script>
+  <script src="js/views/recommendView.js"></script>
+  <script src="js/views/yieldView.js"></script>
+  <script src="js/views/weatherView.js"></script>
+  <script src="js/views/assistantView.js"></script>
+  <script src="js/views/compareView.js"></script>
+  <script src="js/views/teluguView.js"></script>
+
+  <!-- Main App Entrypoint -->
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+# Python virtual environments & cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Secrets & API credentials (NEVER commit!)
+kaggle.json
+.env
+*.pem
+*.key
+
+# Large raw downloaded datasets & generated training artifacts
+backend/kaggle_raw/
+backend/dataset/
+backend/detector_dataset/
+backend/model_artifacts/
+models/
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

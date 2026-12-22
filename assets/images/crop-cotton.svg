@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#dbeafe"/>
+      <stop offset="62%" stop-color="#bfdbfe"/>
+      <stop offset="62%" stop-color="#4a403a"/>
+      <stop offset="100%" stop-color="#292320"/>
+    </linearGradient>
+    <radialGradient id="boll" cx="38%" cy="32%" r="72%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="72%" stop-color="#f3f4f6"/>
+      <stop offset="100%" stop-color="#d1d5db"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <circle cx="88" cy="74" r="38" fill="#fef3c7" opacity="0.85"/>
+  <!-- Black cotton soil ridge -->
+  <path d="M0 258 Q100 240 200 258 T400 252 L400 400 L0 400 Z" fill="#3a332f"/>
+  <!-- Branching stems -->
+  <g stroke="#5c4028" stroke-width="8" stroke-linecap="round" fill="none">
+    <path d="M200 390 C200 300 205 220 202 108"/>
+    <path d="M202 252 C158 232 128 205 102 152"/>
+    <path d="M202 232 C250 212 280 182 308 134"/>
+    <path d="M200 315 C148 296 116 286 92 272"/>
+    <path d="M200 302 C256 286 290 278 318 260"/>
+  </g>
+  <!-- Broad cotton leaves -->
+  <g fill="#2f7d32" stroke="#1e5621" stroke-width="2">
+    <path d="M138 220 C95 215 70 182 78 158 C102 162 126 178 142 200 Z"/>
+    <path d="M262 214 C308 208 334 176 326 150 C302 156 278 172 260 194 Z"/>
+    <path d="M168 302 C122 318 82 300 72 274 C98 272 136 276 168 292 Z"/>
+    <path d="M235 292 C284 310 326 292 336 266 C308 264 268 268 236 284 Z"/>
+  </g>
+  <!-- Cotton bolls -->
+  <g>
+    <!-- Top boll -->
+    <g transform="translate(202,110)">
+      <path d="M-32 16 L0 -2 L32 16 L18 38 L-18 38 Z" fill="#5c4028"/>
+      <circle cx="-18" cy="-4" r="22" fill="url(#boll)"/>
+      <circle cx="18" cy="-2" r="22" fill="url(#boll)"/>
+      <circle cx="0" cy="-22" r="24" fill="url(#boll)"/>
+      <circle cx="0" cy="4" r="20" fill="url(#boll)"/>
+    </g>
+    <!-- Left upper boll -->
+    <g transform="translate(106,154) scale(0.88)">
+      <path d="M-32 16 L0 -2 L32 16 L18 38 L-18 38 Z" fill="#5c4028"/>
+      <circle cx="-18" cy="-4" r="22" fill="url(#boll)"/>
+      <circle cx="18" cy="-2" r="22" fill="url(#boll)"/>
+      <circle cx="0" cy="-22" r="24" fill="url(#boll)"/>
+      <circle cx="0" cy="4" r="20" fill="url(#boll)"/>
+    </g>
+    <!-- Right upper boll -->
+    <g transform="translate(302,138) scale(0.9)">
+      <path d="M-32 16 L0 -2 L32 16 L18 38 L-18 38 Z" fill="#5c4028"/>
+      <circle cx="-18" cy="-4" r="22" fill="url(#boll)"/>
+      <circle cx="18" cy="-2" r="22" fill="url(#boll)"/>
+      <circle cx="0" cy="-22" r="24" fill="url(#boll)"/>
+      <circle cx="0" cy="4" r="20" fill="url(#boll)"/>
+    </g>
+    <!-- Center lower boll -->
+    <g transform="translate(202,248) scale(0.95)">
+      <path d="M-32 16 L0 -2 L32 16 L18 38 L-18 38 Z" fill="#5c4028"/>
+      <circle cx="-18" cy="-4" r="22" fill="url(#boll)"/>
+      <circle cx="18" cy="-2" r="22" fill="url(#boll)"/>
+      <circle cx="0" cy="-22" r="24" fill="url(#boll)"/>
+      <circle cx="0" cy="4" r="20" fill="url(#boll)"/>
+    </g>
+  </g>
+</svg>

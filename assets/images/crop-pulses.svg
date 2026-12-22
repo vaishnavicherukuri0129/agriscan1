@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f0fdf4"/>
+      <stop offset="55%" stop-color="#dcfce7"/>
+      <stop offset="100%" stop-color="#166534"/>
+    </linearGradient>
+    <linearGradient id="pod" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#84cc16"/>
+      <stop offset="55%" stop-color="#4d7c0f"/>
+      <stop offset="100%" stop-color="#365314"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <!-- Stems -->
+  <path d="M200 390 Q198 250 198 68" stroke="#15803d" stroke-width="10" fill="none" stroke-linecap="round"/>
+  <path d="M198 212 Q140 190 92 146" stroke="#15803d" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M198 186 Q256 168 308 134" stroke="#15803d" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <!-- Leaves -->
+  <g fill="#22c55e" stroke="#15803d" stroke-width="2">
+    <ellipse cx="98" cy="140" rx="42" ry="22" transform="rotate(-32 98 140)"/>
+    <ellipse cx="298" cy="126" rx="44" ry="22" transform="rotate(26 298 126)"/>
+    <ellipse cx="145" cy="94" rx="34" ry="18" transform="rotate(-48 145 94)"/>
+    <ellipse cx="248" cy="86" rx="34" ry="18" transform="rotate(42 248 86)"/>
+  </g>
+  <!-- Pulse pods hanging gracefully -->
+  <g>
+    <g transform="translate(132,202) rotate(24)">
+      <path d="M0 0 C18 14 18 98 0 132 C-18 98 -18 14 0 0 Z" fill="url(#pod)"/>
+      <circle cx="0" cy="30" r="9" fill="#a3e635" opacity="0.65"/>
+      <circle cx="0" cy="56" r="9.5" fill="#a3e635" opacity="0.65"/>
+      <circle cx="0" cy="82" r="9" fill="#a3e635" opacity="0.65"/>
+      <circle cx="0" cy="106" r="8" fill="#a3e635" opacity="0.6"/>
+    </g>
+    <g transform="translate(200,180) rotate(-3)">
+      <path d="M0 0 C22 16 22 118 0 156 C-22 118 -22 16 0 0 Z" fill="url(#pod)"/>
+      <circle cx="0" cy="36" r="10.5" fill="#bef264" opacity="0.68"/>
+      <circle cx="0" cy="66" r="11" fill="#bef264" opacity="0.68"/>
+      <circle cx="0" cy="96" r="10.5" fill="#bef264" opacity="0.68"/>
+      <circle cx="0" cy="124" r="9" fill="#bef264" opacity="0.62"/>
+    </g>
+    <g transform="translate(268,194) rotate(-25)">
+      <path d="M0 0 C18 14 18 96 0 130 C-18 96 -18 14 0 0 Z" fill="url(#pod)"/>
+      <circle cx="0" cy="30" r="9" fill="#a3e635" opacity="0.65"/>
+      <circle cx="0" cy="56" r="9.5" fill="#a3e635" opacity="0.65"/>
+      <circle cx="0" cy="82" r="9" fill="#a3e635" opacity="0.65"/>
+      <circle cx="0" cy="105" r="7.5" fill="#a3e635" opacity="0.6"/>
+    </g>
+  </g>
+  <!-- Small yellow legume flowers -->
+  <g fill="#facc15" opacity="0.9">
+    <circle cx="196" cy="70" r="10"/><circle cx="182" cy="78" r="7"/><circle cx="212" cy="78" r="7"/>
+  </g>
+</svg>

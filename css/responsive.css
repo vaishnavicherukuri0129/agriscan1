@@ -1,0 +1,184 @@
+/* =====================================================================
+   Scan2Farm AI - Responsive Breakpoints & Print Stylesheet
+   ===================================================================== */
+
+@media (max-width: 1120px) {
+  .grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .soil-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .form-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .forecast-strip { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+@media (max-width: 960px) {
+  .sidebar {
+    transform: translateX(-100%);
+  }
+  .sidebar.open {
+    transform: translateX(0);
+  }
+  .sidebar-overlay.open {
+    display: block;
+  }
+  .app-main {
+    margin-left: 0;
+  }
+  .menu-btn {
+    display: grid;
+  }
+  .grid-asym,
+  .grid-3,
+  .steps-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .demo-chip span {
+    display: none;
+  }
+  .auth-card {
+    grid-template-columns: 1fr;
+    max-width: 540px;
+  }
+  .auth-visual {
+    min-height: 220px;
+  }
+  .auth-visual-body {
+    padding: 26px 24px;
+  }
+  .auth-highlights {
+    display: none;
+  }
+  .auth-brand-row {
+    margin-bottom: 12px;
+  }
+  .auth-visual-title {
+    font-size: 1.48rem;
+  }
+}
+
+@media (max-width: 680px) {
+  .topbar {
+    padding: 0 14px;
+    height: 60px;
+  }
+  .page-content {
+    padding: 16px 14px 86px;
+  }
+  .bottom-nav {
+    display: flex;
+  }
+  .toast-container {
+    bottom: 76px;
+    right: 12px;
+    left: 12px;
+    max-width: none;
+  }
+  .grid-2,
+  .grid-3,
+  .grid-4,
+  .grid-asym,
+  .steps-grid,
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+  .sample-soil-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .soil-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .hero-inner {
+    padding: 28px 22px;
+  }
+  .hero-card {
+    min-height: 350px;
+  }
+  .hero-title {
+    font-size: 1.9rem;
+  }
+  .hero-actions .btn {
+    width: 100%;
+  }
+  .dash-welcome {
+    padding: 20px;
+  }
+  .feature-pills {
+    grid-template-columns: 1fr;
+  }
+  .compare-bar-row {
+    grid-template-columns: 88px 1fr 70px;
+  }
+  .topbar-actions .btn-report-top .btn-text {
+    display: none;
+  }
+  .topbar-actions .btn-profile-top .btn-text,
+  .topbar-actions .btn-logout-top .btn-text {
+    display: none;
+  }
+  .auth-page {
+    padding: 14px 12px;
+    align-items: flex-start;
+  }
+  .auth-panel {
+    padding: 22px 18px;
+  }
+  .profile-details-grid {
+    grid-template-columns: 1fr;
+  }
+  .forecast-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .season-strip {
+    grid-template-columns: 1fr;
+  }
+  .compat-grid {
+    grid-template-columns: 1fr;
+  }
+  .chat-bubble {
+    max-width: 92%;
+  }
+  .assistant-composer {
+    flex-direction: column;
+  }
+  .assistant-composer .btn {
+    width: 100%;
+  }
+  .lang-toggle-pill .lang-seg {
+    padding: 4px 8px;
+    font-size: 0.76rem;
+  }
+}
+
+/* ---------- Printable Report ---------- */
+@media print {
+  .sidebar,
+  .sidebar-overlay,
+  .topbar,
+  .bottom-nav,
+  .toast-container,
+  .modal-head,
+  .modal-foot,
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #fff !important;
+    color: #000 !important;
+  }
+  .app-main {
+    margin-left: 0 !important;
+  }
+  .modal-backdrop {
+    position: static !important;
+    background: #fff !important;
+    padding: 0 !important;
+  }
+  .modal-box {
+    max-width: none !important;
+    max-height: none !important;
+    box-shadow: none !important;
+    border: none !important;
+  }
+  .modal-body {
+    overflow: visible !important;
+    padding: 0 !important;
+  }
+}

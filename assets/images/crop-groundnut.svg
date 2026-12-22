@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e8f5e9"/>
+      <stop offset="58%" stop-color="#c8e6c9"/>
+      <stop offset="58%" stop-color="#8d5524"/>
+      <stop offset="100%" stop-color="#5c3518"/>
+    </linearGradient>
+    <radialGradient id="pod" cx="35%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#f3d49c"/>
+      <stop offset="65%" stop-color="#cfa05e"/>
+      <stop offset="100%" stop-color="#9e6d32"/>
+    </radialGradient>
+    <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5fa845"/>
+      <stop offset="100%" stop-color="#2e6f22"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <circle cx="320" cy="72" r="36" fill="#fde68a" opacity="0.75"/>
+  <!-- Soil texture waves -->
+  <path d="M0 245 Q100 225 200 242 T400 238 L400 400 L0 400 Z" fill="#7c4720"/>
+  <path d="M0 295 Q120 278 240 300 T400 288 L400 400 L0 400 Z" fill="#633616"/>
+  <!-- Green groundnut foliage -->
+  <g stroke="#255a1b" stroke-width="3" stroke-linecap="round">
+    <path d="M200 250 Q165 180 120 150" fill="none"/>
+    <path d="M200 250 Q200 165 202 120" fill="none"/>
+    <path d="M200 250 Q242 180 290 148" fill="none"/>
+    <path d="M168 238 Q125 205 90 198" fill="none"/>
+    <path d="M235 236 Q275 200 315 198" fill="none"/>
+  </g>
+  <g fill="url(#leaf)">
+    <ellipse cx="122" cy="144" rx="28" ry="17" transform="rotate(-25 122 144)"/>
+    <ellipse cx="155" cy="166" rx="26" ry="16" transform="rotate(20 155 166)"/>
+    <ellipse cx="202" cy="112" rx="22" ry="30"/>
+    <ellipse cx="176" cy="144" rx="24" ry="15" transform="rotate(-35 176 144)"/>
+    <ellipse cx="232" cy="146" rx="24" ry="15" transform="rotate(35 232 146)"/>
+    <ellipse cx="288" cy="144" rx="28" ry="17" transform="rotate(24 288 144)"/>
+    <ellipse cx="255" cy="170" rx="25" ry="15" transform="rotate(-20 255 170)"/>
+    <ellipse cx="95" cy="195" rx="27" ry="15" transform="rotate(-8 95 195)"/>
+    <ellipse cx="312" cy="195" rx="27" ry="15" transform="rotate(10 312 195)"/>
+  </g>
+  <!-- Peanut pods cluster -->
+  <g stroke="#8a5a26" stroke-width="2.5">
+    <g transform="translate(115,275) rotate(-18)">
+      <path d="M-40 0 C-40 -22 -12 -22 0 -10 C12 -22 40 -22 40 0 C40 22 12 22 0 10 C-12 22 -40 22 -40 0 Z" fill="url(#pod)"/>
+      <path d="M-28 -5 H28 M-26 5 H26 M-14 -12 V12 M14 -12 V12" stroke="#a67336" stroke-width="1.4" opacity="0.65"/>
+    </g>
+    <g transform="translate(265,282) rotate(14)">
+      <path d="M-44 0 C-44 -23 -12 -23 0 -11 C12 -23 44 -23 44 0 C44 23 12 23 0 11 C-12 23 -44 23 -44 0 Z" fill="url(#pod)"/>
+      <path d="M-30 -6 H30 M-28 5 H28 M-16 -12 V12 M16 -12 V12" stroke="#a67336" stroke-width="1.4" opacity="0.65"/>
+    </g>
+    <g transform="translate(192,318) rotate(-5)">
+      <path d="M-48 0 C-48 -24 -14 -24 0 -12 C14 -24 48 -24 48 0 C48 24 14 24 0 12 C-14 24 -48 24 -48 0 Z" fill="url(#pod)"/>
+      <path d="M-34 -6 H34 M-32 6 H32 M-18 -13 V13 M18 -13 V13" stroke="#a67336" stroke-width="1.4" opacity="0.65"/>
+    </g>
+    <g transform="translate(115,342) rotate(22)">
+      <path d="M-34 0 C-34 -18 -10 -18 0 -8 C10 -18 34 -18 34 0 C34 18 10 18 0 8 C-10 18 -34 18 -34 0 Z" fill="url(#pod)"/>
+    </g>
+    <g transform="translate(285,344) rotate(-22)">
+      <path d="M-36 0 C-36 -19 -10 -19 0 -9 C10 -19 36 -19 36 0 C36 19 10 19 0 9 C-10 19 -36 19 -36 0 Z" fill="url(#pod)"/>
+    </g>
+  </g>
+</svg>
